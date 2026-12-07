@@ -156,8 +156,26 @@ Each tool accepts an optional `cwd` if your client starts servers outside the pr
 
 Issues and PRs welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). `npm test` runs the whole suite (Node's built-in runner, no install needed).
 
+## Sponsors
+
+agenthandoff is free and MIT-licensed, built and maintained in spare time. Sponsorship keeps it fast, tested on every OS, and compatible with each new agent release.
+
+**Individuals:** a [star](https://github.com/srinixrao/agenthandoff) helps other developers find it. [Sponsoring](https://github.com/sponsors/srinixrao) at any amount keeps it maintained.
+
+**Companies:** if your team relies on agenthandoff, sponsor it and get:
+
+- your logo and link in this section,
+- priority on your bug reports and feature requests,
+- a say in the roadmap (team handoff, shared rules across repos, more agents).
+
+Start at [github.com/sponsors/srinixrao](https://github.com/sponsors/srinixrao), or open an issue titled "Sponsorship" to talk first.
+
+<!-- sponsors:start -->
+_Your logo here. Be the first sponsor._
+<!-- sponsors:end -->
+
 ## Author
 
-Created and maintained by **[Sridhar Rao](https://github.com/srinixrao)**. If this saved you a re-explaining session, a star helps others find it, and [sponsoring](https://github.com/sponsors/srinixrao) keeps it maintained.
+Created and maintained by **[Sridhar Rao](https://github.com/srinixrao)**.
 
 MIT © Sridhar Rao
