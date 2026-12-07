@@ -4,8 +4,8 @@
   "description": "Hit a rate limit? Hand your coding session to another AI agent (Claude Code, Codex, Cursor) without re-explaining anything. Zero dependencies, zero API keys.",
   "type": "module",
   "bin": {
-    "agenthandoff": "./bin/agenthandoff.js",
-    "handoff": "./bin/agenthandoff.js"
+    "agenthandoff": "bin/agenthandoff.js",
+    "handoff": "bin/agenthandoff.js"
   },
   "exports": {
     ".": "./src/index.js",
