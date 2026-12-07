@@ -1,5 +1,5 @@
 {
-  "name": "agenthandoff",
+  "name": "@srinixrao/agenthandoff",
   "version": "0.1.0",
   "description": "Hit a rate limit? Hand your coding session to another AI agent (Claude Code, Codex, Cursor) without re-explaining anything. Zero dependencies, zero API keys.",
   "type": "module",

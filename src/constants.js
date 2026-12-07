@@ -5,6 +5,7 @@ const pkg = JSON.parse(readFileSync(new URL('../package.json', import.meta.url),
 
 export const NAME = 'agenthandoff';
 export const VERSION = pkg.version;
+export const PKG = pkg.name; // npm package to install/npx (scoped)
 export const REPO_URL = (pkg.homepage || 'https://github.com/srinixrao/agenthandoff').replace(/#.*$/, '');
 
 export const DIR = '.handoff';

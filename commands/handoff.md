@@ -12,5 +12,5 @@ The user is about to hand this session to another AI agent (rate limit, tool swi
    Do not edit the block between the `AGENTHANDOFF:SNAPSHOT` markers; it is machine-written.
 2. For every decision locked in during this session that is not yet in `.handoff/DECISIONS.md`, call the `log_decision` tool (title + why).
 3. Call the `snap` tool with note: $ARGUMENTS
-   (If the agenthandoff MCP tools are unavailable, run `npx agenthandoff snap "$ARGUMENTS"` instead.)
+   (If the agenthandoff MCP tools are unavailable, run `npx @srinixrao/agenthandoff snap "$ARGUMENTS"` instead.)
 4. Show the user the resume prompt the tool returned in a code block, and tell them: paste it into the next agent.

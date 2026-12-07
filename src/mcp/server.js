@@ -2,7 +2,7 @@
 // stdout is the protocol channel: nothing else may write to it.
 import readline from 'node:readline';
 import path from 'node:path';
-import { NAME, VERSION, DIR, LIMITS } from '../constants.js';
+import { NAME, PKG, VERSION, DIR, LIMITS } from '../constants.js';
 import { projectRoot, handoffFile, isInitialized, readText, UsageError } from '../utils/fsx.js';
 import { snap } from '../commands/snap.js';
 import { buildPrompt } from '../commands/resume.js';
@@ -64,7 +64,7 @@ export function callTool(name, args = {}, fallbackCwd) {
     case 'get_context': {
       const root = projectRoot(cwd);
       if (!isInitialized(root)) {
-        return `${NAME} is not set up in ${root}. Run \`npx ${NAME} init\` (or call the snap tool, which sets it up) to start tracking handoff state.`;
+        return `${NAME} is not set up in ${root}. Run \`npx ${PKG} init\` (or call the snap tool, which sets it up) to start tracking handoff state.`;
       }
       const s = status({ cwd: root });
       const git = s.git ? `branch ${s.branch} @ ${s.head?.hash ?? '(no commits)'}, ${s.uncommitted} uncommitted file(s)` : 'not a git repository';

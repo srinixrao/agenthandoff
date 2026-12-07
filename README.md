@@ -7,7 +7,7 @@
 Hand a live coding session from Claude Code to Codex to Cursor (and back) in one command.<br>
 Zero dependencies. Zero API keys. Works offline.
 
-[![npm](https://img.shields.io/npm/v/agenthandoff.svg)](https://www.npmjs.com/package/agenthandoff)
+[![npm](https://img.shields.io/npm/v/%40srinixrao%2Fagenthandoff.svg)](https://www.npmjs.com/package/@srinixrao/agenthandoff)
 [![CI](https://github.com/srinixrao/agenthandoff/actions/workflows/ci.yml/badge.svg)](https://github.com/srinixrao/agenthandoff/actions/workflows/ci.yml)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![dependencies: 0](https://img.shields.io/badge/dependencies-0-brightgreen.svg)
@@ -25,7 +25,7 @@ You're 2 hours into a refactor with Claude Code. You hit the 5-hour limit. You o
 ## The fix
 
 ```bash
-npx agenthandoff snap "hit limit mid auth refactor"
+npx @srinixrao/agenthandoff snap "hit limit mid auth refactor"
 ```
 
 That reads the real state of your repo (branch, commits, staged, modified and untracked files, diff stats, recently touched files) and writes it to `.handoff/CONTEXT.md`. It also copies a short resume prompt to your clipboard. Paste it into the next agent and it continues where the last one stopped.
@@ -40,7 +40,7 @@ Pick one. All of them run the same code.
 
 | You use | Install |
 |---|---|
-| Any terminal | `npx agenthandoff init`, or install globally with `npm i -g agenthandoff` |
+| Any terminal | `npx @srinixrao/agenthandoff init`, or install globally with `npm i -g @srinixrao/agenthandoff` (then just type `agenthandoff` or `handoff`) |
 | **Claude Code** (recommended) | `/plugin marketplace add srinixrao/agenthandoff` then `/plugin install agenthandoff@agenthandoff` |
 | **Codex CLI** | Add the MCP server to `~/.codex/config.toml` ([snippet](#mcp-server-codex-cursor-others)) |
 | **Cursor** | Add the MCP server to `.cursor/mcp.json` ([snippet](#mcp-server-codex-cursor-others)) |
@@ -51,7 +51,7 @@ Requires Node.js 18.3+ and (optionally) git. macOS, Linux, Windows and WSL.
 
 ```bash
 # once per project
-npx agenthandoff init
+npx @srinixrao/agenthandoff init
 ```
 
 This creates `.handoff/` and wires `CLAUDE.md` and `AGENTS.md`, so every agent reads the shared state automatically.
@@ -62,7 +62,7 @@ This creates `.handoff/` and wires `CLAUDE.md` and `AGENTS.md`, so every agent r
 /handoff hit 5h limit mid auth refactor
 ```
 
-Claude writes down the objective, the immediate next step and any decisions it locked in while it still has the context, then snapshots git. (Without the plugin: `npx agenthandoff snap "..."`.)
+Claude writes down the objective, the immediate next step and any decisions it locked in while it still has the context, then snapshots git. (Without the plugin: `npx @srinixrao/agenthandoff snap "..."`.)
 
 **In Codex (or any agent):** paste. The resume prompt is already on your clipboard:
 
@@ -80,7 +80,7 @@ Do this now, in order:
 4. Then continue immediately from "Immediate Next Step". Do not re-ask questions settled in DECISIONS.md ...
 ```
 
-**Coming back later:** `npx agenthandoff resume --agent claude`.
+**Coming back later:** `npx @srinixrao/agenthandoff resume --agent claude`.
 
 ## What it creates
 
@@ -126,13 +126,13 @@ The plugin adds:
 ```toml
 [mcp_servers.agenthandoff]
 command = "npx"
-args = ["-y", "agenthandoff", "mcp"]
+args = ["-y", "@srinixrao/agenthandoff", "mcp"]
 ```
 
 **Cursor**, `.cursor/mcp.json`:
 
 ```json
-{ "mcpServers": { "agenthandoff": { "command": "npx", "args": ["-y", "agenthandoff", "mcp"] } } }
+{ "mcpServers": { "agenthandoff": { "command": "npx", "args": ["-y", "@srinixrao/agenthandoff", "mcp"] } } }
 ```
 
 Each tool accepts an optional `cwd` if your client starts servers outside the project.
