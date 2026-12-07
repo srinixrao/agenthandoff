@@ -1,0 +1,53 @@
+{
+  "name": "agenthandoff",
+  "version": "0.1.0",
+  "description": "Hit a rate limit? Hand your coding session to another AI agent (Claude Code, Codex, Cursor) without re-explaining anything. Zero dependencies, zero API keys.",
+  "type": "module",
+  "bin": {
+    "agenthandoff": "./bin/agenthandoff.js",
+    "handoff": "./bin/agenthandoff.js"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18.3"
+  },
+  "scripts": {
+    "test": "node --test",
+    "pack:check": "npm pack --dry-run"
+  },
+  "keywords": [
+    "ai",
+    "agents",
+    "claude-code",
+    "codex",
+    "cursor",
+    "handoff",
+    "context",
+    "rate-limit",
+    "mcp",
+    "cli",
+    "agents-md",
+    "claude-md"
+  ],
+  "author": "Sridhar Rao (https://github.com/srinixrao)",
+  "license": "MIT",
+  "homepage": "https://github.com/srinixrao/agenthandoff#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/srinixrao/agenthandoff.git"
+  },
+  "bugs": {
+    "url": "https://github.com/srinixrao/agenthandoff/issues"
+  },
+  "funding": "https://github.com/sponsors/srinixrao"
+}

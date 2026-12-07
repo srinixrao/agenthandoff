@@ -1,0 +1,12 @@
+{
+  "name": "agenthandoff",
+  "owner": { "name": "Sridhar Rao", "url": "https://github.com/srinixrao" },
+  "metadata": { "description": "Cross-agent session handoff for Claude Code, Codex and Cursor." },
+  "plugins": [
+    {
+      "name": "agenthandoff",
+      "source": "./",
+      "description": "Hand off a coding session to another AI agent without losing context."
+    }
+  ]
+}

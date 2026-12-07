@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use or reference this software, please cite it as below."
+title: "agenthandoff: cross-agent session handoff for AI coding tools"
+type: software
+authors:
+  - name: "Sridhar Rao"
+repository-code: "https://github.com/srinixrao/agenthandoff"
+license: MIT
+version: 0.1.0

@@ -1,0 +1,16 @@
+{
+  "name": "agenthandoff",
+  "version": "0.1.0",
+  "description": "Hand off a coding session to another AI agent without losing context. Auto-snapshots before compaction and at session end; /handoff writes a resume prompt.",
+  "author": { "name": "Sridhar Rao", "url": "https://github.com/srinixrao" },
+  "homepage": "https://github.com/srinixrao/agenthandoff",
+  "repository": "https://github.com/srinixrao/agenthandoff",
+  "license": "MIT",
+  "keywords": ["handoff", "context", "codex", "cursor", "rate-limit"],
+  "mcpServers": {
+    "agenthandoff": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/bin/agenthandoff.js", "mcp"]
+    }
+  }
+}

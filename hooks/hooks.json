@@ -1,0 +1,27 @@
+{
+  "description": "Auto-snapshot handoff state. Only runs in projects that already have a .handoff/ folder.",
+  "hooks": {
+    "PreCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/bin/agenthandoff.js\" snap --if-initialized --quiet --no-copy --cwd \"${CLAUDE_PROJECT_DIR}\" \"auto: before context compaction\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/bin/agenthandoff.js\" snap --if-initialized --quiet --no-copy --cwd \"${CLAUDE_PROJECT_DIR}\" \"auto: session ended\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}
